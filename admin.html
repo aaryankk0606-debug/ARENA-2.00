@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d1b"><title>ARENA 2.0 | Admin</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><img src="assets/society-logo.jpg" alt="Society logo"><span class="brand-copy"><small>Sri Balaji Society's</small><strong>Balaji College of Arts, Commerce &amp; Science</strong></span><img src="assets/college-logo.webp" alt="College logo"></a><a class="nav-cta" href="index.html">Public website ↗</a></header>
+<main class="register-section" style="min-height:80vh"><div class="section-wrap" style="max-width:1050px">
+<div class="section-kicker">ARENA 2.0 / PRIVATE AREA</div><h1 style="font:600 42px 'Space Grotesk';margin:18px 0">Admin <span style="color:#a879ff">Dashboard</span></h1>
+<div class="registration-form" id="loginPanel" style="max-width:470px"><h3>Administrator sign in</h3><p class="form-intro">Only the authorised event administrator can access participant records.</p>
+<label>Admin email<input id="adminEmail" type="email" autocomplete="username" value="aryank010626@gmail.com"></label>
+<label>Password<input id="adminPassword" type="password" autocomplete="current-password" placeholder="Your Firebase Auth password"></label>
+<button class="button button-primary" id="loginButton" style="width:100%">Sign in securely ↗</button><div class="form-status" id="loginStatus"></div></div>
+<div id="dashboard" style="display:none;margin-top:25px">
+<div style="display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap"><div><h2 style="font:600 24px 'Space Grotesk'">Participant registrations</h2><p id="count" style="color:#aab4c9;font-size:12px"></p></div><button class="button button-ghost" id="logoutButton">Sign out</button></div>
+<div class="registration-form" style="margin-top:18px"><div class="form-row"><label>Search<input id="searchInput" placeholder="Name, college, phone or reference ID"></label><label>Filter by event<select id="eventFilter"><option value="">All events</option><option>Free Fire</option><option>Xtempo</option><option>Reel Making</option><option>Poster Making</option></select></label></div><button class="button button-primary" id="exportButton">Export CSV ↓</button><div style="overflow-x:auto"><table style="width:100%;min-width:650px"><thead><tr><th>Reference</th><th>Event</th><th>Team leader</th><th>College</th><th>Phone</th><th>Team size</th><th>Members</th></tr></thead><tbody id="registrationsBody"></tbody></table></div><p id="emptyState" style="color:#aab4c9;font-size:12px;padding:20px 0">No registrations found.</p></div></div>
+</div></main><script type="module" src="admin.js"></script></body></html>

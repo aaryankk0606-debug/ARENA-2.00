@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1b">
+  <title>ARENA 2.0 | Balaji College</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="ARENA 2.0 home">
+    <img src="assets/society-logo.jpg" alt="Sri Balaji Society logo">
+    <span class="brand-copy"><small>Sri Balaji Society's</small><strong>Balaji College of Arts, Commerce &amp; Science</strong></span>
+    <img src="assets/college-logo.webp" alt="Balaji College logo">
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="mainNav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#events">Events</a>
+    <a class="nav-cta" href="#register">Register Now</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="eyebrow"><span></span> THE INTERCOLLEGIATE FEST</div>
+    <h1>ARENA <em>2.0</em></h1>
+    <p class="hero-subtitle">Think bold. Create more. Compete beyond limits.</p>
+    <p class="hero-desc">A celebration of ideas, creativity, communication and competitive spirit by<br class="desktop-only"> Sri Balaji Society's Balaji College of Arts, Commerce &amp; Science.</p>
+    <div class="hero-actions"><a class="button button-primary" href="#events">Explore Events <b>↗</b></a><a class="button button-ghost" href="#register">Register your team</a></div>
+    <div class="hero-foot"><span>OPEN TO ELIGIBLE STUDENTS</span><span>•</span><span>11th · 12th · Undergraduate</span></div>
+  </div>
+  <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+  <div class="hero-index">A / 02</div>
+</section>
+
+<section class="intro section-wrap" id="about">
+  <div class="section-kicker">01 — ABOUT THE FEST</div>
+  <div class="intro-grid">
+    <h2>More than a<br><span>competition.</span></h2>
+    <div><p>ARENA 2.0 brings students together to showcase talent, sharpen ideas and turn creativity into action.</p>
+      <p class="muted">Participants from Balaji College and other colleges are welcome, subject to the eligibility criteria below.</p>
+      <div class="eligibility"><strong>ELIGIBILITY</strong><span>Class 11 &amp; 12 — all streams</span><span>Undergraduate students</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="events-section section-wrap" id="events">
+  <div class="section-kicker">02 — CHOOSE YOUR ARENA</div>
+  <div class="section-heading"><h2>Four ways to <span>stand out.</span></h2><p>Explore the currently announced events. More events will be announced soon.</p></div>
+  <div class="event-grid">
+    <article class="event-card event-fire">
+      <div class="event-number">EVENT 01</div><div class="event-symbol">⌁</div>
+      <div class="event-type">SQUAD COMPETITION</div><h3>Free Fire</h3>
+      <p>Build your squad, coordinate your strategy and compete together.</p>
+      <div class="event-bottom"><span>Team leader registration</span><button class="text-button" data-event="Free Fire">Register ↗</button></div>
+    </article>
+    <article class="event-card event-x">
+      <div class="event-number">EVENT 02</div><div class="event-symbol">✳</div>
+      <div class="event-type">BUSINESS SPEAKING</div><h3>Xtempo</h3>
+      <p>Get a business-related topic and present your thoughts with clarity, confidence and creativity.</p>
+      <div class="event-bottom"><span>Group registration</span><button class="text-button" data-event="Xtempo">Register ↗</button></div>
+    </article>
+    <article class="event-card event-reel">
+      <div class="event-number">EVENT 03</div><div class="event-symbol">▶</div>
+      <div class="event-type">CREATIVE MEDIA</div><h3>Reel Making</h3>
+      <p>Tell a compelling story through short-form video and creative direction.</p>
+      <div class="event-bottom"><span>Team registration</span><button class="text-button" data-event="Reel Making">Register ↗</button></div>
+    </article>
+    <article class="event-card event-poster">
+      <div class="event-number">EVENT 04</div><div class="event-symbol">▧</div>
+      <div class="event-type">DESIGN &amp; CREATIVITY</div><h3>Poster Making</h3>
+      <p>Turn an idea into a striking visual message through design.</p>
+      <div class="event-bottom"><span>Team registration</span><button class="text-button" data-event="Poster Making">Register ↗</button></div>
+    </article>
+  </div>
+  <div class="coming-soon"><span>+</span><div><strong>Two more events are on the way.</strong><small>Stay tuned for the next announcement.</small></div><b>COMING SOON</b></div>
+</section>
+
+<section class="register-section" id="register">
+  <div class="section-wrap register-grid">
+    <div class="register-copy">
+      <div class="section-kicker">03 — OFFICIAL REGISTRATION</div>
+      <h2>Your moment.<br><span>Your arena.</span></h2>
+      <p>Team leaders can submit one registration for their entire team. Add every team member's details carefully before submitting.</p>
+      <div class="privacy-note"><span>▣</span><div><strong>Your information stays private.</strong><small>Participant details are visible only to the authorised event administrator. They are not displayed publicly.</small></div></div>
+    </div>
+    <form class="registration-form" id="registrationForm">
+      <div class="form-top"><span>ARENA 2.0 / ENTRY FORM</span><span class="required-note">* Required fields</span></div>
+      <h3>Register your team</h3>
+      <p class="form-intro">Team leader details</p>
+      <label>Full name <i>*</i><input name="leaderName" required maxlength="80" autocomplete="name" placeholder="Enter team leader's full name"></label>
+      <div class="form-row">
+        <label>Email address <i>*</i><input name="email" type="email" required maxlength="120" autocomplete="email" placeholder="name@example.com"></label>
+        <label>Mobile number <i>*</i><input name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit number"></label>
+      </div>
+      <label>College / Institution name <i>*</i><input name="college" required maxlength="120" placeholder="Enter your college name"></label>
+      <div class="form-row">
+        <label>Education level <i>*</i><select name="level" required><option value="">Select level</option><option>Class 11</option><option>Class 12</option><option>Undergraduate</option></select></label>
+        <label>Stream / Course <i>*</i><input name="course" required maxlength="80" placeholder="e.g. Commerce / BBA"></label>
+      </div>
+      <label>Choose event <i>*</i><select name="event" id="eventSelect" required><option value="">Select an event</option><option>Free Fire</option><option>Xtempo</option><option>Reel Making</option><option>Poster Making</option></select></label>
+      <div class="form-divider"></div>
+      <div class="members-heading"><div><h4>Team members</h4><small>Add the other members of your team. Do not add the team leader again.</small></div><button type="button" class="add-member" id="addMember">+ Add member</button></div>
+      <div id="membersList"></div>
+      <label class="consent"><input type="checkbox" name="consent" required><span>I confirm that the information provided is accurate and I agree to be contacted about this registration.</span></label>
+      <button class="button button-primary submit-button" id="submitButton" type="submit">Submit registration <b>↗</b></button>
+      <p class="form-foot">Please submit only once per team. The registration confirmation will include your reference ID.</p>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="footer-brand">ARENA <span>2.0</span></div><p>Sri Balaji Society's · Balaji College of Arts, Commerce &amp; Science</p><small>© ARENA 2.0 · Official event registration portal</small><a href="admin.html" class="admin-link">Administrator</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
