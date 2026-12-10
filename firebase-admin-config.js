@@ -1,12 +1,12 @@
-// Keep the same Firebase web configuration as firebase-config.js.
-// Firebase web config is not a password. Database access is protected by Firestore Rules.
+
 export const firebaseConfig = {
-  apiKey: "PASTE_YOUR_FIREBASE_API_KEY",
-  authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_YOUR_PROJECT_ID",
-  storageBucket: "PASTE_YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID",
-  appId: "PASTE_YOUR_FIREBASE_APP_ID"
+  apiKey: "AIzaSyAkdbA1QXhwoKolLCE31Jk1N1r1kT2oCGQ",
+  authDomain: "arena-2-f86c1.firebaseapp.com",
+  projectId: "arena-2-f86c1",
+  storageBucket: "arena-2-f86c1.firebasestorage.app",
+  messagingSenderId: "438822183268",
+  appId: "1:438822183268:web:048554297ee6a1938c1a71"
 };
-export const firebaseConfigReady = !firebaseConfig.apiKey.startsWith("PASTE_") &&
-  !firebaseConfig.projectId.startsWith("PASTE_");
+
+export const firebaseConfigReady = true;
+
